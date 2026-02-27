@@ -1,0 +1,47 @@
+.contact-hero {
+  min-height: 100vh;
+  background: radial-gradient(circle at center, #1a0000, #000000);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* หัวข้อใหญ่จัดเต็ม */
+.contact-title {
+  font-size: 70px;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: 4px;
+  margin-bottom: 40px;
+  text-shadow: 0 0 20px rgba(225, 6, 0, 0.9);
+}
+
+/* ข้อมูลติดต่อ */
+.contact-info p {
+  font-size: 24px;
+  color: #cccccc;
+  margin: 15px 0;
+}
+
+/* ปุ่มใหญ่ */
+.contact-btn {
+  margin-top: 40px;
+  padding: 18px 50px;
+  font-size: 20px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #e10600, #ff2a2a);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* hover glow */
+.contact-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(225, 6, 0, 1);
+}
